@@ -69,6 +69,19 @@ Copy-Item -LiteralPath ".\mochi-ragdoll-pixel" `
   -Destination (Join-Path $petsPath "mochi-ragdoll-pixel") -Recurse -Force
 ```
 
+## KuroCat edition (macOS)
+
+A native `.kurocat` adaptation of **Mochi Ragdoll Pixel** is also available for [KuroCat](https://github.com/chanke17/KuroCat) (`>= 1.4.6`).
+
+<p align="center">
+  <img src="./kurocat/mochi-ragdoll-preview.png" alt="Mochi Ragdoll KuroCat preview" width="280">
+</p>
+
+To install in KuroCat:
+
+1. Download [`kurocat/mochi-ragdoll.kurocat`](./kurocat/mochi-ragdoll.kurocat).
+2. Double-click the `.kurocat` file or drag and drop it onto your KuroCat desktop pet window.
+
 ## Repository structure
 
 ```text
@@ -81,6 +94,9 @@ codex-pet-cat/
 │   ├── pet.json
 │   ├── preview.png
 │   └── spritesheet.webp
+├── kurocat/
+│   ├── mochi-ragdoll.kurocat
+│   └── mochi-ragdoll-preview.png
 └── README.md
 ```
 
